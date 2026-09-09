@@ -1,4 +1,4 @@
-# Panduan GitHub Project — Capstone
+# Panduan GitHub Project Capstone
 
 Selamat datang! Halaman ini adalah panduan singkat untuk memakai **GitHub Project** sebagai alat monitoring progress capstone kamu. Ikuti urutan halaman di bawah ini kalau kamu baru pertama kali pakai GitHub Project.
 
